@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 22 - DOM Basics: Interactive Counter & Status</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 520px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.5;
+        }
+        #countDisplay {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+        button {
+            padding: 8px 14px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="pageTitle">Day 22: DOM Manipulation</h1>
+    <p id="statusText">Click a button to update the page live!</p>
+    <div id="countDisplay">0</div>
+
+    <button id="incBtn">+1</button>
+    <button id="decBtn">-1</button>
+    <button id="boostBtn">+5</button>
+    <button id="resetBtn">Reset</button>
+
+    <script src="day22.js"></script>
+</body>
+</html>
