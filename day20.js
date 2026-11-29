@@ -2,8 +2,8 @@
 const studentRecord = {
     name: "Zenn Hatashema",
     grade: 12,
-    strand: "TVL-ICT CSS",
-    subjects: ["Computer Programming", "Networking", "Research"],
+    strand: "CSS",
+    subjects: ["CSS", "PeH", "Research", "Philosopy", "MIL"],
     grades: [93, 94, 95, 96]
 };
 
